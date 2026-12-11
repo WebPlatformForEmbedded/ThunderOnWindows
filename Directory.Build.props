@@ -12,16 +12,16 @@
     <EnableCoreMessaging Condition="'$(EnableCoreMessaging)'==''">true</EnableCoreMessaging>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-    <IncludePath>$(SolutionDir)include\bridge\meta</IncludePath>
+    <IncludePath>$(SolutionDir)include\bridge</IncludePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-    <IncludePath>$(SolutionDir)include\bridge\meta</IncludePath>
+    <IncludePath>$(SolutionDir)include\bridge</IncludePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-    <IncludePath>$(SolutionDir)include\bridge\meta</IncludePath>
+    <IncludePath>$(SolutionDir)include\bridge</IncludePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-    <IncludePath>$(SolutionDir)include\bridge\meta</IncludePath>
+    <IncludePath>$(SolutionDir)include\bridge</IncludePath>
   </PropertyGroup>
   <ItemDefinitionGroup>
     <ClCompile>
